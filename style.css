@@ -1,0 +1,230 @@
+* {
+  font-family: 'Poppins', sans-serif;
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #0d1117;
+  color: #fff;
+}
+
+/* Navbar */
+.navbar {
+  background: linear-gradient(90deg, #030000, #0d0101);
+  color: #fbfcfd;
+  }
+
+.navbar-brand {
+  font-weight: bold;
+  font-size: 1.5rem;
+}
+
+#about{
+background: linear-gradient(90deg, #000208, #010007);
+
+}
+#about h2 {
+    color: #f6f6f6;
+}
+/* Hero Section */
+#home {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  text-align: center;
+  background: linear-gradient(135deg, #060000 #ef0202);
+background-image:url(backgroundimg.webp);
+display: flex;
+}
+
+#home h1 {
+  font-size: 3rem;
+  animation: fadeInDown 2s ease;
+  color: #f80303;
+}
+
+#home .highlight {
+  color: #f6f6f6;
+}
+
+#typing-text {
+  color: #ff6a00;
+  font-size: 1.5rem;
+  margin-top: 10px;
+  min-height: 40px;
+}
+
+.explore-btn {
+  background: linear-gradient(90deg, #ff6a00, #ee0979);
+  border: none;
+  color: white;
+  transition: transform 0.3s ease;
+}
+.explore-btn:hover {
+  transform: scale(1.1);
+}
+
+/* Keyframes */
+@keyframes fadeInDown {
+  from {opacity: 0; transform: translateY(-50px);}
+  to {opacity: 1; transform: translateY(0);}
+}
+
+/* Section Styling */
+section {
+  padding: 80px 0;
+}
+
+h2.section-title {
+  text-align: center;
+  margin-bottom: 50px;
+  color: #ff6a00;
+  text-transform: uppercase;
+  font-weight: 700;
+}
+
+/* Skills */
+.skill {
+  background: #161b22;
+  border-radius: 12px;
+  padding: 20px;
+  transition: transform 0.3s ease, background 0.3s ease;
+  
+ 
+}
+
+#skills{
+    background-image: url(backpic5skill.jpg);
+    display: flex;
+}
+#skills h2{
+    color: white;
+}
+.skill:hover {
+  transform: translateY(-10px) scale(1.05);
+  background: linear-gradient(135deg, #ff6a00, #ee0979);
+}
+
+/* Projects */
+
+#projects{
+    
+    background-image: url(projectback.jpeg);
+    display: flex;
+}
+#projects h2{
+    color: white;
+}
+
+.project-card {
+  background: #161b22;
+  border-radius: 15px;
+  padding: 20px;
+  transition: all 0.4s ease;
+  cursor: pointer;
+}
+
+.project-card:hover {
+  transform: scale(1.05) rotate(1deg);
+  box-shadow: 0 0 15px #ff6a00;
+}
+
+/* Contact */
+#contact input, #contact textarea {
+  background: #00060b;
+  border: none;
+  color: #0e0101;
+}
+
+
+#contact button {
+  background: linear-gradient(90deg, #ff6a00, #ee0979);
+  border: none;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #111;
+  color: #bbb;
+}
+/* Experience Section */
+#experience {
+  padding: 80px 0;
+  background-color: #021650;
+  background-image: url(fullback1.avif);
+  display: flex;
+}
+#experience h2{
+    color: rgb(246, 3, 3);
+}
+
+.experience-card {
+  background: #f7f7fb;
+  border-radius: 12px;
+  padding: 25px 30px;
+  margin: 20px auto;
+  max-width: 700px;
+  transition: transform 0.3s ease, background 0.3s ease;
+}
+
+.experience-card:hover {
+  transform: translateY(-10px) scale(1.02);
+  background: linear-gradient(135deg, #161616, #0e0e0e);
+}
+
+.experience-card h4 {
+  color: #c52306;
+  margin-bottom: 5px;
+}
+
+.experience-card h5 {
+  color: #bbb;
+  margin-bottom: 15px;
+}
+
+.experience-card p {
+  line-height: 1.6;
+}
+#resume{
+ background-color: #021650;
+}
+#resume h2{
+    color: red;
+}
+#resume p{
+    text-align: center;
+}
+
+#contact h2 {
+    color: red;
+}
+/*new*/
+/* Contact form input styles */
+#contact .form-control {
+  background-color: #0b0101;     /* Input background color */
+  border: 2px solid #007bff;     /* Border color */
+  color: #080101;                   /* Text color */
+  border-radius: 8px;
+  padding: 12px;
+  transition: all 0.3s ease;
+}
+
+/* On focus (when you click in the box) */
+#contact .form-control:focus {
+  border-color: #ff6600;         /* Focus border color */
+  box-shadow: 0 0 10px rgba(255, 102, 0, 0.4); /* Glow effect */
+  background-color: #fff;        /* Background when focused */
+}
+
+/* Change placeholder color */
+#contact ::placeholder {
+  color: #f7f5f5;
+  font-style: italic;
+}
+#contact p{
+    text-align: center;
+    color: #0b0101;
+}
